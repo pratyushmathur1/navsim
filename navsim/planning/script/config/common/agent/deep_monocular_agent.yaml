@@ -1,0 +1,14 @@
+_target_: navsim.agents.deep_monocular.deep_monocular_agent.DeepMonocularAgent
+_convert_: 'all'
+
+trajectory_sampling:
+  _target_: nuplan.planning.simulation.trajectory.trajectory_sampling.TrajectorySampling
+  _convert_: 'all'
+  time_horizon: 5
+  interval_length: 0.25
+
+checkpoint_path: null
+sam_model_name: timm/vit_pe_spatial_small_patch16_512.fb
+n_blocks: 4
+n_proposals: 50
+
